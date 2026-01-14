@@ -1,0 +1,19 @@
+.custom-alert {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  z-index: 1000;
+}
+
+.custom-alert-content {
+  width: auto;
+  padding: 10px;
+}
+
+.custom-alert-success {
+  background: rgb(0, 255, 0); /* Light green background */
+}
+
+.custom-alert-error {
+  background: rgb(255, 0, 0); /* Light red background */
+}
